@@ -1,0 +1,4 @@
+* text=auto
+*.cmd text eol=crlf
+*.jpg binary
+third-party/** linguist-vendored
